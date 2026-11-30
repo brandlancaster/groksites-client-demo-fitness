@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classes &amp; Schedule | Orren Athletics</title>
+  <meta name="description" content="Sample class types and a weekly schedule for Orren Athletics, a fictional boutique fitness studio. Filter the board by day. A Grok Sites demo.">
+  <meta name="robots" content="noindex, nofollow">
+  <meta property="og:title" content="Classes & Schedule | Orren Athletics">
+  <meta property="og:description" content="Sample class types and a weekly schedule for Orren Athletics, a fictional boutique fitness studio. Filter the board by day. A Grok Sites demo.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://gs-demo-fitness.pages.dev/classes.html">
+  <meta property="og:image" content="https://gs-demo-fitness.pages.dev/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Classes & Schedule | Orren Athletics">
+  <meta name="twitter:description" content="Sample class types and a weekly schedule for Orren Athletics, a fictional boutique fitness studio. Filter the board by day. A Grok Sites demo.">
+  <meta name="twitter:image" content="https://gs-demo-fitness.pages.dev/og-image.jpg">
+  <meta name="theme-color" content="#0B0C0A">
+  <link rel="canonical" href="https://gs-demo-fitness.pages.dev/classes.html">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Unbounded:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="demo-bar">Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Orren Athletics is a fictional business.</div>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="logo" href="index.html">Orren <span>Athletics</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+      <nav id="menu" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="classes.html" aria-current="page">Classes</a>
+      <a href="memberships.html">Memberships</a>
+      <a href="coaches.html">Coaches</a>
+      <a href="visit.html">Visit</a>
+      <a href="trial.html" class="btn btn-nav">Free trial</a>
+      </nav>
+    </div>
+  </header>
+  <main id="main">
+    <header class="page-hero">
+      <div class="wrap">
+        <p class="eyebrow">Classes</p>
+        <h1>The work, on a clock.</h1>
+        <p class="lede">Four coached class types, plus Open Floor during staffed hours. The board below is a sample weekly schedule for this demo.</p>
+      </div>
+    </header>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="cards two">
+          <article class="card reveal" id="build">
+            <img src="images/class-build.webp" alt="A loaded barbell on a rack beside a bowl of lifting chalk." width="1152" height="864">
+            <div class="card-body">
+              <span class="tag">55 minutes</span>
+              <h3>Build</h3>
+              <p>Strength foundations. Squats, hinges, presses, and pulls, coached from the basics up. Newer members spend more time on positions; experienced lifters add load.</p>
+            </div>
+          </article>
+          <article class="card reveal" id="engine">
+            <img src="images/class-engine.webp" alt="A row of air bikes and rowing machines along a concrete wall with a lime light strip." width="1152" height="864">
+            <div class="card-body">
+              <span class="tag">45 minutes</span>
+              <h3>Engine</h3>
+              <p>Conditioning intervals on the bike, rower, and turf. The pieces are short, the clock is honest, and every session has a way to scale the work.</p>
+            </div>
+          </article>
+          <article class="card reveal" id="forge">
+            <img src="images/class-forge.webp" alt="A weight sled and medicine balls on a turf lane in a dark gym." width="1152" height="864">
+            <div class="card-body">
+              <span class="tag">45 minutes</span>
+              <h3>Forge 45</h3>
+              <p>The signature mixed class: a strength bias, then a conditioning finish. Built for people who want a full session without spending all evening in the room.</p>
+            </div>
+          </article>
+          <article class="card reveal" id="reset">
+            <img src="images/class-reset.webp" alt="Stacked yoga mats, foam rollers, and resistance bands in a quiet corner of the gym." width="1152" height="864">
+            <div class="card-body">
+              <span class="tag">40 minutes</span>
+              <h3>Reset</h3>
+              <p>Mobility and recovery. Positions, breathing, and quiet work that supports the heavier days. Open to any member, including first-week intros.</p>
+            </div>
+          </article>
+        </div>
+        <p class="fine" style="margin-top:1.25rem">Open Floor is a coached 75-minute block where you can run your own work, with a coach available for questions. It appears on the sample board a few evenings and on Sunday.</p>
+      </div>
+    </section>
+
+    <section class="section alt" id="schedule-board">
+      <div class="wrap">
+        <p class="eyebrow">This week</p>
+        <h2>Weekly schedule</h2>
+        <p class="lede">Filter by day, or view the full week. Coach names and times are samples.</p>
+        <div class="sched-toolbar">
+          <span class="sample-flag">Sample schedule</span>
+          <div class="day-filters" role="group" aria-label="Filter schedule by day">
+            <button type="button" data-day="all" aria-pressed="true">Full week</button>
+            <button type="button" data-day="mon" aria-pressed="false">Mon</button>
+            <button type="button" data-day="tue" aria-pressed="false">Tue</button>
+            <button type="button" data-day="wed" aria-pressed="false">Wed</button>
+            <button type="button" data-day="thu" aria-pressed="false">Thu</button>
+            <button type="button" data-day="fri" aria-pressed="false">Fri</button>
+            <button type="button" data-day="sat" aria-pressed="false">Sat</button>
+            <button type="button" data-day="sun" aria-pressed="false">Sun</button>
+          </div>
+        </div>
+        <div class="sched-grid" id="schedule">
+        <section class="sched-day" data-day="mon">
+          <h3>Monday</h3>
+          <ol>
+            <li>
+              <time datetime="05:45">5:45 am</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="06:45">6:45 am</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="09:15">9:15 am</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="12:10">12:10 pm</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Priya</span>
+            </li>
+            <li>
+              <time datetime="17:30">5:30 pm</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="18:30">6:30 pm</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="19:30">7:30 pm</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Priya</span>
+            </li>
+          </ol>
+        </section>
+        <section class="sched-day" data-day="tue">
+          <h3>Tuesday</h3>
+          <ol>
+            <li>
+              <time datetime="05:45">5:45 am</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="06:45">6:45 am</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="09:15">9:15 am</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Priya</span>
+            </li>
+            <li>
+              <time datetime="12:10">12:10 pm</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="17:30">5:30 pm</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="18:30">6:30 pm</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="19:15">7:15 pm</time>
+              <span class="cls">Open Floor</span>
+              <span class="meta">75 min · Mateo</span>
+            </li>
+          </ol>
+        </section>
+        <section class="sched-day" data-day="wed">
+          <h3>Wednesday</h3>
+          <ol>
+            <li>
+              <time datetime="05:45">5:45 am</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="06:45">6:45 am</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="09:15">9:15 am</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Priya</span>
+            </li>
+            <li>
+              <time datetime="12:10">12:10 pm</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="17:30">5:30 pm</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="18:30">6:30 pm</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="19:30">7:30 pm</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Priya</span>
+            </li>
+          </ol>
+        </section>
+        <section class="sched-day" data-day="thu">
+          <h3>Thursday</h3>
+          <ol>
+            <li>
+              <time datetime="05:45">5:45 am</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="06:45">6:45 am</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="09:15">9:15 am</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="12:10">12:10 pm</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Priya</span>
+            </li>
+            <li>
+              <time datetime="17:30">5:30 pm</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="18:30">6:30 pm</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="19:15">7:15 pm</time>
+              <span class="cls">Open Floor</span>
+              <span class="meta">75 min · Ellis</span>
+            </li>
+          </ol>
+        </section>
+        <section class="sched-day" data-day="fri">
+          <h3>Friday</h3>
+          <ol>
+            <li>
+              <time datetime="05:45">5:45 am</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="06:45">6:45 am</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="09:15">9:15 am</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Priya</span>
+            </li>
+            <li>
+              <time datetime="12:10">12:10 pm</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="17:15">5:15 pm</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="18:15">6:15 pm</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+          </ol>
+        </section>
+        <section class="sched-day" data-day="sat">
+          <h3>Saturday</h3>
+          <ol>
+            <li>
+              <time datetime="08:00">8:00 am</time>
+              <span class="cls">Build</span>
+              <span class="meta">55 min · Nia</span>
+            </li>
+            <li>
+              <time datetime="09:15">9:15 am</time>
+              <span class="cls">Engine</span>
+              <span class="meta">45 min · Mateo</span>
+            </li>
+            <li>
+              <time datetime="10:15">10:15 am</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="11:15">11:15 am</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Priya</span>
+            </li>
+          </ol>
+        </section>
+        <section class="sched-day" data-day="sun">
+          <h3>Sunday</h3>
+          <ol>
+            <li>
+              <time datetime="08:30">8:30 am</time>
+              <span class="cls">Reset</span>
+              <span class="meta">40 min · Priya</span>
+            </li>
+            <li>
+              <time datetime="09:30">9:30 am</time>
+              <span class="cls">Forge 45</span>
+              <span class="meta">45 min · Ellis</span>
+            </li>
+            <li>
+              <time datetime="10:30">10:30 am</time>
+              <span class="cls">Open Floor</span>
+              <span class="meta">75 min · Nia</span>
+            </li>
+          </ol>
+        </section>
+        </div>
+        <p class="fine" style="margin-top:1.1rem">A live studio would connect this board to a booking tool. For this demo, use the <a href="trial.html">free trial form</a> to request a first class.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="ft">
+        <div>
+          <p class="logo-f">Orren Athletics</p>
+          <p>A boutique strength and conditioning studio in the Railworks of Forten. Forten is a fictional town used for this demo.</p>
+        </div>
+        <div>
+          <p><strong style="color:var(--mist)">Visit</strong></p>
+          <ul>
+            <li>214 Lumen Street</li>
+            <li>Railworks, Forten</li>
+            <li><a href="tel:+15555550176">(555) 555-0176</a></li>
+            <li><a href="mailto:hello@orren.example.com">hello@orren.example.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <p><strong style="color:var(--mist)">Explore</strong></p>
+          <ul>
+            <li><a href="classes.html">Classes &amp; schedule</a></li>
+            <li><a href="memberships.html">Memberships</a></li>
+            <li><a href="coaches.html">Coaches</a></li>
+            <li><a href="trial.html">Start a free trial</a></li>
+            <li><a href="visit.html">About &amp; visit</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="legal">
+        <p>Demo site by <a href="https://gs-groksites.pages.dev">Grok Sites</a>. Orren Athletics is a fictional business. Hours, prices, names, and contact details are samples for demonstration only.</p>
+        <p>&copy; <span data-year>2026</span> Orren Athletics (demo).</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
